@@ -4,10 +4,10 @@ Aggiornato durante il check-in settimanale (vedi Personal/Hyrox/log-settimanale.
 
 | Giorno | Data | Sessione |
 |---|---|---|
-| Lunedì | 2026-11-23 | GAMBE TAPER: squat 105kg 3x3, RDL 100 2x6, bulgaro 32 2x6, hip thrust 55 2x8, leg curl 37.5 2 serie. Niente affondi, 1-2 rip in canna. FINALE 2x1km a 4:30 rec 1' con le scarpe in carbonio. Mobilità del fisio (90-90 switch e lift-off) |
-| Martedì | 2026-11-24 | LIBERO. Facoltativo 30' easy in bici sotto FC 134. Routine bandelletta e mobilità del fisio |
-| Mercoledì | 2026-11-25 | UPPER A VOLUME PIENO (ultima settimana di carico): trazioni +5kg 3x6, rematore 72.5kg 3x10 puliti, panca 80kg 4x4, military 20kg per mano 2x10. Niente cedimento, niente aggiunte. Core fuori fino alla gara. Mobilità del fisio |
-| Giovedì | 2026-11-26 | SOGLIA sul tapis: 10' riscaldamento, 4x1km a 4:05-4:10 rec 60", 4 allunghi da 20", defaticamento. Niente sostituzioni. Se hai dormito meno di 5h o HRV sotto 52: 30' easy. Mobilità del fisio |
-| Venerdì | 2026-11-27 | RIPOSO. Mobilità del fisio e routine bandelletta. A letto presto |
-| Sabato | 2026-11-28 | PASSO GARA + CAMBI, ultimo allenamento forte, col compagno all'Hiperlift di Legnano. Nel riscaldamento 2-3 allunghi da 20". 4 giri di 1km a 4:30-4:35 (primo km non sotto 4:30, i 4 km entro 10") + stazione: ski 1000 / sled pull 50m / row 1000 / wall ball 100. Orologio HIIT con giro a ogni cambio. In coppia: ski sotto 3:40, pull sotto 3:30 (prova il cambio a metà tratto), row sotto 4:00 con un solo cambio a 500m, wall ball sotto 3:00 a turni di 25. Nessun gel nuovo |
-| Domenica | 2026-11-29 | AEROBICO FACILE 40': bici sotto FC 134 o corsa a 5:39. CHECK-IN CON CLAUDE: scheda della settimana di gara (taper secco -50/60%) |
+| Lunedì | 2026-11-30 | SETTIMANA DI GARA, taper secco (-50/60% volume, intensità invariata, niente aggiunte). FISIO. Poi GAMBE RICHIAMO: squat 105kg 2x3, RDL 100 2x5, bulgaro 32 1x6 per gamba. Finale 2x1km a 4:30 rec 1'. Se il fisio lavora pesante sulla gamba: solo 20' bici sotto FC 134 |
+| Martedì | 2026-12-01 | UPPER RICHIAMO, max 30': trazioni +5kg 2x5, panca 80kg 2x4, rematore 72.5kg 2x8. Niente military, niente core. Mobilità del fisio |
+| Mercoledì | 2026-12-02 | SOGLIA RICHIAMO: 10' riscaldamento corso, 3x1km a 4:05-4:10 rec 90", 4 allunghi da 20", 5' defaticamento. Se hai dormito meno di 5h o HRV sotto 52: 20' easy |
+| Giovedì | 2026-12-03 | RIPOSO. Mobilità del fisio e routine bandelletta. Controlla l'orario di partenza. A letto presto |
+| Venerdì | 2026-12-04 | ULTIMO RICHIAMO A PASSO GARA, 25-30' in tutto: 10' easy con 3 allunghi, poi 2 giri di 1km a 4:30 + stazione corta (giro 1 ski 500, giro 2 row 500 con cambio a 250m in coppia). Se c'è la slitta da pull libera: un tratto a testa a 103kg cambiando a metà, per decidere la divisione di domenica. A letto presto |
+| Sabato | 2026-12-05 | ATTIVAZIONE 15': 10' easy (bici o corsa a 5:39), 3 allunghi da 20", mobilità. Borsa pronta, cena normale, niente cibi nuovi |
+| Domenica | 2026-12-06 | GARA HYROX DOUBLES, Fiera Milano Rho. Corsa 4:30-4:35, primo km non sotto 4:30. Row un solo cambio a 500m, wall ball turni da 25 con avviso a 20, gel solo già provati |
